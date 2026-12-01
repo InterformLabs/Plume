@@ -56,6 +56,10 @@
   .bw-item:last-child { border-bottom: none; }
   .bw-name { font-size: 13px; color: var(--white-dim); flex: 1; }
   .bw-price { font-size: 12px; color: var(--gold); white-space: nowrap; }
+  .wine-price { margin-bottom: 12px; padding: 12px 14px; border: 1px solid rgba(201,169,110,0.2); background: var(--gold-dim); text-align: center; }
+  .wine-price-label { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(201,169,110,0.6); margin-bottom: 6px; }
+  .wine-price-row { font-family: 'Cormorant Garamond', serif; font-size: 17px; color: var(--gold); display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 10px; }
+  .wine-price-row .sep { color: rgba(201,169,110,0.35); }
   .note { text-align: center; font-size: 11px; letter-spacing: 0.12em; font-style: italic; color: rgba(240,236,228,0.3); margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(201,169,110,0.1); }
   .page-footer { text-align: center; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--gold-line); }
   .page-footer a { font-size: 9px; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(201,169,110,0.25); text-decoration: none; }
@@ -185,7 +189,7 @@
           <div class="spirit-section-title">Cognac</div>
           <div class="spirit-item"><span class="spirit-name">R&eacute;my Martin VSOP</span><span class="spirit-prices">$14 <span>|</span> $24</span></div>
           <div class="spirit-item"><span class="spirit-name">Courvoisier</span><span class="spirit-prices">$9 <span>|</span> $16</span></div>
-          <div class="spirit-item"><span class="spirit-name">Hennessey VSOP</span><span class="spirit-prices">$12 <span>|</span> $22</span></div>
+          <div class="spirit-item"><span class="spirit-name">Hennessy VSOP</span><span class="spirit-prices">$12 <span>|</span> $22</span></div>
           <div class="spirit-item"><span class="spirit-name">D&rsquo;Uss&eacute; VSOP</span><span class="spirit-prices">$12 <span>|</span> $22</span></div>
         </div>
         <div class="spirit-section">
@@ -204,7 +208,7 @@
     <div class="bw-grid">
       <div class="bw-section">
         <div class="bw-title">Beer</div>
-        <div class="bw-item"><span class="bw-name">Praire Fairy</span><span class="bw-price">$8</span></div>
+        <div class="bw-item"><span class="bw-name">Prairie Fairy</span><span class="bw-price">$8</span></div>
         <div class="bw-item"><span class="bw-name">The Wolf</span><span class="bw-price">$8</span></div>
         <div class="bw-item"><span class="bw-name">Aprikat</span><span class="bw-price">$8</span></div>
         <div class="bw-item"><span class="bw-name">Main Squeeze</span><span class="bw-price">$8</span></div>
@@ -212,13 +216,23 @@
       </div>
       <div class="bw-section">
         <div class="bw-title">Wine</div>
-        <div class="bw-item"><span class="bw-name">Gran Passione</span><span class="bw-price">$12 / $16 / $45</span></div>
-        <div class="bw-item"><span class="bw-name">Jean Paul</span><span class="bw-price">$12 / $16 / $45</span></div>
-        <div class="bw-item"><span class="bw-name">Ogio</span><span class="bw-price">$12 / $16 / $45</span></div>
-        <div class="bw-item"><span class="bw-name">La Marca Proseco</span><span class="bw-price">$12 / $16 / $45</span></div>
+        <div class="wine-price">
+          <div class="wine-price-label">All wines, by the glass or bottle</div>
+          <div class="wine-price-row"><span>6oz $12</span><span class="sep">|</span><span>9oz $16</span><span class="sep">|</span><span>Bottle $45</span></div>
+        </div>
+        <div class="bw-item"><span class="bw-name">Gran Passione</span></div>
+        <div class="bw-item"><span class="bw-name">Ogio</span></div>
+        <div class="bw-item"><span class="bw-name">La Marca Prosecco</span></div>
+        <div class="bw-item"><span class="bw-name">Horizon de Bichot Chardonnay</span></div>
+        <div class="bw-item"><span class="bw-name">Horizon de Bichot Pinot Noir</span></div>
+        <div class="bw-item"><span class="bw-name">Gianni Masciarelli Trebbiano d&rsquo;Abruzzo</span></div>
+        <div class="bw-item"><span class="bw-name">Gianni Masciarelli Montepulciano d&rsquo;Abruzzo</span></div>
+        <div class="bw-item"><span class="bw-name">Gianni Masciarelli Cerasuolo d&rsquo;Abruzzo DOC</span></div>
+        <div class="bw-item"><span class="bw-name">Scarpetta Pinot Grigio</span></div>
+        <div class="bw-item"><span class="bw-name">Piattelli Torrontes</span></div>
+        <div class="bw-item"><span class="bw-name">Piattelli Reserve Cafayate</span></div>
       </div>
     </div>
-    <p style="text-align:center; font-size:10px; letter-spacing:0.12em; color:rgba(240,236,228,0.25); margin-top:8px;">Wine: 6oz / 9oz / Bottle</p>
     <div class="note">Please ask your server for this week's features &amp; recommendations</div>
   </div>
 
